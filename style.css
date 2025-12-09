@@ -1,0 +1,35 @@
+body {
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar .nav-link {
+  color: #444;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.sidebar .nav-link.active {
+  background: #f1f3f5;
+  font-weight: bold;
+}
+
+.sidebar .nav-link:hover {
+  background: #f1f3f5;
+}
+
+.content {
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding: 30px;
+  overflow-y: auto;
+}
